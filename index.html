@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON MATH ENGINE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="search-container">
+            <input type="text" id="featureSearch" placeholder="SEARCH FEATURE (e.g. TRAJECTORY, CALCULATOR, LOGARITHM)..." onkeyup="filterFeatures()">
+        </div>
+    </header>
+
+    <main>
+        <div class="feature-scroller" id="scroller">
+            <div class="feature-item" data-name="calculator">
+                <h3>[ 01 ] BASIC_CALCULATOR</h3>
+                <p>Standard arithmetic operations with high-precision floats.</p>
+            </div>
+            <div class="feature-item" data-name="trajectory">
+                <h3>[ 02 ] ROCKET_TRAJECTORY</h3>
+                <p>Simulate flight paths using Tsiolkovsky equations.</p>
+            </div>
+            <div class="feature-item" data-name="orbital">
+                <h3>[ 03 ] ORBITAL_MECHANICS</h3>
+                <p>Calculate Keplerian elements and escape velocity.</p>
+            </div>
+            <div class="feature-item" data-name="calculus">
+                <h3>[ 04 ] SYMBOLIC_CALCULUS</h3>
+                <p>Integrals, derivatives, and limit expansions via SymPy.</p>
+            </div>
+            <div class="feature-item" data-name="thrust">
+                <h3>[ 05 ] THRUST_VECTORING</h3>
+                <p>Analyze gimbal angles and stabilization torque.</p>
+            </div>
+        </div>
+
+        <div class="terminal-input">
+            <span class="prompt">SYSTEM@USER:~$</span>
+            <input type="text" id="mathInput" placeholder="ENTER COMMAND...">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
